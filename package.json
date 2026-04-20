@@ -1,0 +1,32 @@
+{
+  "name": "lindabay",
+  "version": "1.0.0",
+  "description": "MUSIC PLAYER",
+  "keywords": [
+    "MUSIC",
+    "PLAYER"
+  ],
+  "homepage": "https://github.com/Farm-IQ/lindabay#readme",
+  "bugs": {
+    "url": "https://github.com/Farm-IQ/lindabay/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Farm-IQ/lindabay.git"
+  },
+  "license": "ISC",
+  "author": "EMMANUEL KETER",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npm start",
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "vercel": "^51.8.0"
+  }
+}
